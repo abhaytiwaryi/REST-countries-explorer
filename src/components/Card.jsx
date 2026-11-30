@@ -2,7 +2,7 @@ import React from 'react'
 
 const Card = () => {
   return (
-    <div className='h-100 w-100 rounded-lg overflow-hidden bg-white'>
+    <div className='h-100 w-100 rounded-lg overflow-hidden bg-white shadow border border-gray-200'>
         <img className='h-55 w-full' src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/3840px-Flag_of_India.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="India-flag" />
 
         <div className='flex flex-col justify-between gap-2 p-3'>
