@@ -3,8 +3,9 @@ import Card from './Card'
 
 const Content = () => {
   return (
-    <div className='flex-1 flex bg-gray-100'>
-        <div className='flex p-5 gap-8'>
+    <div className='flex-1 overflow-y-auto bg-gray-100'>
+        <div className='w-full flex flex-col p-5 overflow-hidden gap-8'>
+            <Card />
             <Card />
             <Card />
         </div>

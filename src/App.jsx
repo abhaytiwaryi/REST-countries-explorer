@@ -5,7 +5,7 @@ import Searchbar from './components/Searchbar'
 
 const App = () => {
   return (
-    <div className='min-h-screen min-w-screen flex flex-col'>
+    <div className='h-screen w-full flex flex-col overflow-hidden'>
       <Navbar />
       <Searchbar />
       <Content />

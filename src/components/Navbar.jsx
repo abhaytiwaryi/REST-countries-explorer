@@ -10,7 +10,7 @@ const Navbar = () => {
         </div>
 
         <div>
-          <button className='flex gap-1'><Moon/>Dark mode</button>
+          <button className='text-xs flex items-center justify-center border border-gray-200 shadow-xs px-1 py-1 gap-1 sm:py-3 sm:px-2 sm:text-sm cursor-pointer rounded-lg'><Moon/>Dark mode</button>
         </div>
 
     </div>
