@@ -7,7 +7,6 @@ const App = () => {
   return (
     <div className='h-screen w-full flex flex-col overflow-hidden'>
       <Navbar />
-      <Searchbar />
       <Content />
     </div>
   )

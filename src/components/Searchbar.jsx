@@ -3,8 +3,8 @@ import { Search } from 'lucide-react'
 
 const Searchbar = () => {
   return (
-    <div className='w-full flex flex-col gap-3 sm:flex-row sm:justify-between items-center p-5 justify-between bg-gray-100'>
-        <div className='max-w-80 flex gap-2 outline-none shadow-xs bg-white px-3 py-3 rounded-lg border border-gray-200'>
+    <div className='w-full flex flex-col gap-3 sm:flex-row sm:justify-between items-center justify-between bg-gray-100'>
+        <div className='max-w-80 flex outline-none shadow-xs bg-white px-3 py-3 rounded-lg border border-gray-200'>
             <Search />
             <input 
             type="text" 
