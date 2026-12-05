@@ -5,12 +5,18 @@ import Searchbar from './Searchbar'
 const Content = () => {
   return (
     <div className='flex-1 overflow-y-auto scrollbar-none bg-gray-100'>
-        <div className='w-full flex flex-col p-5 overflow-hidden gap-8'>
+      <div className='w-full flex flex-col p-5 gap-8'>
+            
             <Searchbar />
-            <Card />
-            <Card />
-            <Card />
-        </div>
+
+            <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8'>
+              <Card />
+              <Card />
+              <Card />
+              <Card />
+            </div>
+
+      </div>
     </div>
   )
 }

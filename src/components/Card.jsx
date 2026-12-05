@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 const Card = () => {
   return (
     <Link to="/country/India" className='block'>
-        <div className='max-h-100 max-w-100  rounded-lg overflow-hidden bg-white shadow border border-gray-200 flex flex-col flex-cols-1 sm:grid-cols-2 lg:grid-cols-3 hover:scale-102 duration-300 ease-in-out hover:shadow-lg transition-transform cursor-pointer'>
+        <div className='h-full w-full  rounded-lg overflow-hidden bg-white shadow border border-gray-200 flex flex-col flex-cols-1 sm:grid-cols-2 lg:grid-cols-3 hover:scale-102 duration-300 ease-in-out hover:shadow-lg transition-transform cursor-pointer'>
             <img 
             className='h-55 w-full object-cover' 
             src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/3840px-Flag_of_India.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="India-flag" />
