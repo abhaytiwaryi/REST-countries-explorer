@@ -9,6 +9,7 @@ const App = () => {
   
   return (
     <div className='h-screen w-full flex flex-col overflow-hidden'>
+      <Navbar />
       <Routes>
         <Route path="/" element={<Content />} />
         <Route path="/country/:name" element={<CountryDetail />} />

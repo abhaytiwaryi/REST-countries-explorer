@@ -1,8 +1,10 @@
 import React from 'react'
 import {Globe, Moon, Sun} from 'lucide-react'
 
-const Navbar = ({mode, setMode}) => {
- 
+const Navbar = ({mode}) => {
+  const toggleMode = () => {
+    setMode((prev) => (prev === 'light' ? 'dark' : 'light'))
+  }
   return (
     <div className='h-20 w-full flex justify-between items-center p-5'>
         <div className='flex items-center gap-2'>
