@@ -6,6 +6,8 @@ import { useState, useEffect } from 'react'
 const Content = () => {
   const [countries, setCountries] = useState([])
   const [Loading, setLoading] = useState(true)
+  const [searchQuery, setSearchQuery] = useState("")
+  const [selectedRegion, setSelectedRegion] = useState("")
 
   useEffect( () => {
     const fetchCountries = async () => {
@@ -31,6 +33,14 @@ const Content = () => {
     }
     fetchCountries()
   },[])
+
+  const filterContries = countries.filter((country) => {
+    const matchesSearch = country.name?.toLowercase().includes(searchQuery.toLowerCase()) || country.capital?.toLowerCase().includes(searchQuery.toLowercase())
+
+    const matchesRegion = selectedRegion === ' ' || country.region === selectedRegion
+
+    return matchesSearch && matchesRegion
+  })
 
   return (
     <div className='flex-1 overflow-y-auto scrollbar-none bg-gray-100'>
