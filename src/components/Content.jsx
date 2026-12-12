@@ -34,10 +34,15 @@ const Content = () => {
     fetchCountries()
   },[])
 
-  const filterContries = countries.filter((country) => {
-    const matchesSearch = country.name?.toLowercase().includes(searchQuery.toLowerCase()) || country.capital?.toLowerCase().includes(searchQuery.toLowercase())
+  const filteredCountries = countries.filter((country) => {
+    const query = searchQuery.toLowerCase()
 
-    const matchesRegion = selectedRegion === ' ' || country.region === selectedRegion
+    const matchesSearch =
+      country.names?.common?.toLowerCase().includes(query) ||
+      country.capitals?.[0]?.name?.toLowerCase().includes(query)
+
+    const matchesRegion =
+      selectedRegion === '' || country.region === selectedRegion
 
     return matchesSearch && matchesRegion
   })
@@ -46,15 +51,19 @@ const Content = () => {
     <div className='flex-1 overflow-y-auto scrollbar-none bg-gray-100'>
       <div className='w-full flex flex-col p-5 gap-8'>
             
-            <Searchbar />
-
+            <Searchbar
+              searchQuery={searchQuery}
+              setSearchQuery={setSearchQuery}
+              selectedRegion={selectedRegion}
+              setSelectedRegion={setSelectedRegion}
+            />
             {Loading ? (
               <p className='text-center text-gray-600 font-medium'>Ruko Zara Sabar Karo... Loading Countries...</p>
             ) : (
-              <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8'>
-              {countries.map( (country) => (
-                <Card key={country.codes.alpha_3} country={country}/>
-              ))}
+            <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8'>
+              {filteredCountries.map((country) => (
+              <Card key={country.codes.alpha_3} country={country} />
+               ))}
             </div>
             )}
 
